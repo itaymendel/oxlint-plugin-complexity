@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.2.1] - 2026-12-20
+
+### Changed
+
+- Bump @oxlint/plugins from 1.93.0 to 1.96.0 (#192)
+- Bump oxlint from 1.93.0 to 1.96.0 (#192)
+- Bump oxc-parser from 0.158.0 to 0.161.0 (#192)
+- Bump @types/node from 22.20.5 to 22.20.7 (#192)
+- Bump prettier from 3.10.1 to 3.10.2 (#192)
+- Bump vitest from 5.1.0 to 5.1.2 (#192)
+
 ## [4.2.0] - 2026-11-25
 
 ### Fixed
@@ -334,7 +345,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - GitHub Actions CI pipeline
 - Pre-commit hooks with Husky
 
-[Unreleased]: https://github.com/itaymendel/oxlint-plugin-complexity/compare/v4.2.0...HEAD
+[Unreleased]: https://github.com/itaymendel/oxlint-plugin-complexity/compare/v4.2.1...HEAD
+[4.2.1]: https://github.com/itaymendel/oxlint-plugin-complexity/compare/v4.2.0...v4.2.1
 [4.2.0]: https://github.com/itaymendel/oxlint-plugin-complexity/compare/v4.1.1...v4.2.0
 [4.1.1]: https://github.com/itaymendel/oxlint-plugin-complexity/compare/v4.1.0...v4.1.1
 [4.1.0]: https://github.com/itaymendel/oxlint-plugin-complexity/compare/v4.0.0...v4.1.0
